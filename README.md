@@ -1,122 +1,151 @@
-# Abhinav Mehra — Python Backend & AI/ML Developer
+# Abhinav Mehra | Python Backend • AI/ML • Computer Vision
 
 <div align="center">
 
-### Python • Django • FastAPI • AI/ML • Computer Vision
+<a href="https://ai-resume-o6n3.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/abhinav-mehra-203046362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://github.com/abhinavmehra031-source"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
 
-I build practical software and AI applications with Python, backend frameworks, APIs, databases, and machine learning.
+### Building useful applications with Python, backend engineering and applied AI.
 
-[🌐 Portfolio](https://ai-resume-o6n3.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/abhinav-mehra-203046362/) · [🐙 GitHub](https://github.com/abhinavmehra031-source)
+[Projects](#-featured-projects) · [Tech Stack](#-technology-toolbox) · [Currently Learning](#-currently-learning) · [Connect](#-lets-connect)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&center=true&vCenter=true&width=650&lines=Python+Backend+Development;Django+%7C+FastAPI+%7C+REST+APIs;AI%2FML+%7C+Computer+Vision;Learning+by+building+real+projects" alt="Typing introduction" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a **B.Tech Computer Science & Engineering graduate** focused on Python backend development and applied AI/ML. I have hands-on experience with Python, Django, REST APIs, databases, machine learning, computer vision, and GenAI through projects and practical internship work.
+I'm a **B.Tech Computer Science & Engineering graduate** interested in Python backend development and applied AI/ML. I enjoy turning ideas into working applications—from web platforms and REST APIs to computer-vision experiments.
 
-Currently, I'm looking for **entry-level Software Engineering, Python Backend, AI/ML, and GenAI opportunities** where I can contribute, learn from experienced engineers, and build reliable software.
+- 🐍 Working with **Python, Django, REST APIs and databases**
+- 🤖 Exploring **machine learning, GenAI and computer vision**
+- 🧰 Building and improving projects while strengthening software engineering fundamentals
+- 🎯 Interested in **entry-level Python Backend, Software Engineering and AI/ML roles**
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | What I built | Demo |
-|---|---|---|
-| **AI Resume Analyzer** | Resume analysis and job-focused insights using Python/Django | [Live](https://ai-resume-1-lb0y.onrender.com) |
-| **YOLOv8 Object Detection** | Real-time image/video/webcam object detection with a Django interface | [Live](https://object-detection-using-yolo-9xhw.onrender.com) |
-| **Daylight Productivity Assistant** | Web-based productivity application | [Live](https://tourmaline-malabi-a79c11.netlify.app/) |
-| **Accredian Enterprise Landing Page** | Responsive frontend implementation | [Live](https://assignment-delta-rust-39.vercel.app/) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-👉 Explore the source code and project documentation in my repositories.
+### ⚡ TachyonPulse
+A Python process-profiling project focused on inspecting running processes, sampling stack traces and visualising performance data.
+
+**Focus:** Python internals · Profiling · FastAPI · React
+
+[↗ Explore repository](https://github.com/abhinavmehra031-source/TachyonPulse)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 AI Resume Analyzer
+A Django application that parses PDF/DOCX resumes and presents structured resume information and job-application insights.
+
+**Focus:** Python · Django · Document parsing
+
+[↗ Source code](https://github.com/abhinavmehra031-source/Ai-Resume-Analyzer) · [Live demo](https://ai-resume-1-lb0y.onrender.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 YOLOv8 Object Detection
+A computer-vision web application supporting image, video and webcam detection, with history and CSV export.
+
+**Focus:** YOLOv8 · OpenCV · Django
+
+[↗ Source code](https://github.com/abhinavmehra031-source/Object-Detection-) · [Live demo](https://object-detection-using-yolo-9xhw.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ Eye Disease Detection
+An educational retinal-image classification project using EfficientNet-B0 and PyTorch.
+
+**Focus:** PyTorch · Deep Learning · Django
+
+[↗ Explore repository](https://github.com/abhinavmehra031-source/Eye-disease-detection)
+
+> Educational project only; not intended for medical diagnosis.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects and experiments</b></summary>
+
+- [Portfolio website](https://github.com/abhinavmehra031-source/Portfolio)
+- [Other repositories and experiments](https://github.com/abhinavmehra031-source?tab=repositories)
+
+</details>
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Technology Toolbox
 
-### Languages
-Python · SQL · JavaScript
+| Area | Technologies |
+|---|---|
+| Languages | Python · SQL · JavaScript |
+| Backend | Django · FastAPI · Flask · REST APIs |
+| AI / ML | Scikit-learn · PyTorch · YOLOv8 · OpenCV · MediaPipe |
+| Data | Pandas · NumPy · Matplotlib |
+| Databases | MySQL · PostgreSQL · MongoDB |
+| Tools | Git · GitHub · Docker · Linux · VS Code |
+| Concepts | OOP · DSA fundamentals · API development · Database fundamentals |
 
-### Backend
-Django · FastAPI · Flask · REST APIs
+---
 
-### AI / Machine Learning
-Scikit-learn · PyTorch · YOLOv8 · OpenCV · MediaPipe · GenAI
+## 🌱 Currently Learning
 
-### Data & Databases
-Pandas · NumPy · Matplotlib · MySQL · PostgreSQL · MongoDB
+- Strengthening problem-solving and data structures
+- Building cleaner, testable Python backend services
+- Practising Docker, PostgreSQL and cloud deployment
+- Exploring GenAI, LLM applications and RAG fundamentals
 
-### Tools & Platforms
-Git · GitHub · Docker · Linux · VS Code · Vercel · Render
+---
 
-### Core Concepts
-OOP · Data Structures & Algorithms · Machine Learning · API Development · Database Fundamentals
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abhinavmehra031-source&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub contribution statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavmehra031-source&layout=compact&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=abhinavmehra031-source&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ---
 
 ## 💼 Experience
 
-### AI/ML Intern — CS Infotech
+**AI/ML Intern — CS Infotech | 2026**
 
-**2026**
-
-- Worked with Python and practical AI/ML workflows.
-- Gained hands-on exposure to data science, machine learning, GenAI, Django, databases, and APIs.
-- Worked on building and improving practical software/AI solutions.
+- Gained practical exposure to Python, AI/ML workflows and data science.
+- Worked with technologies including Django, databases and APIs.
+- Developed hands-on experience through project-based tasks.
 
 ---
 
-## 📌 What I'm Currently Working On
+## 🤝 Let's Connect
 
-- Improving **Data Structures & Algorithms** for technical interviews.
-- Building production-oriented Python backend applications.
-- Learning more about **FastAPI, PostgreSQL, Docker, cloud deployment, and GenAI/RAG**.
-- Improving software engineering, testing, and system-design fundamentals.
+I'm open to connecting with developers, learning from the community and exploring suitable entry-level opportunities.
 
----
+- 💼 [LinkedIn](https://www.linkedin.com/in/abhinav-mehra-203046362/)
+- 🐙 [GitHub](https://github.com/abhinavmehra031-source)
+- 🌐 [Portfolio](https://ai-resume-o6n3.vercel.app/)
 
-## 📂 Portfolio Structure
+<div align="center">
 
-```text
-Portfolio/
-├── api/
-├── index.html
-├── script.js
-├── style.css
-├── requirements.txt
-├── vercel.json
-├── .gitignore
-└── README.md
-```
+**Thanks for visiting! If a project interests you, explore the code and share your feedback.**
 
-## 💻 Run Locally
+<img src="https://komarev.com/ghpvc/?username=abhinavmehra031-source&style=flat-square&color=blue" alt="Profile views" />
 
-```bash
-git clone https://github.com/abhinavmehra031-source/Portfolio.git
-cd Portfolio
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser.
-
----
-
-## 🎯 Career Focus
-
-**Primary:** Python Backend / Software Engineering  
-**Secondary:** AI/ML / GenAI / Computer Vision
-
-I'm interested in building software that is useful, maintainable, and scalable while continuously improving my engineering fundamentals.
-
----
-
-## 📫 Connect
-
-- **GitHub:** https://github.com/abhinavmehra031-source
-- **LinkedIn:** https://www.linkedin.com/in/abhinav-mehra-203046362/
-- **Portfolio:** https://ai-resume-o6n3.vercel.app/
-
----
-
-⭐ If you find my projects useful, feel free to explore the repositories or connect with me.
+</div>
