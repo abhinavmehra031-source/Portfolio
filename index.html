@@ -3,253 +3,119 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhinav Mehra | Python Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <meta name="theme-color" content="#080b16" />
+  <meta name="description" content="Abhinav Mehra — AI/ML, Computer Vision and Python Full Stack Developer. Explore selected projects and experience." />
+  <title>Abhinav Mehra | AI/ML · Computer Vision · Full Stack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <div id="scroll-progress"></div>
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-logo">AM</div>
+  <nav id="navbar" aria-label="Main navigation">
+    <a class="nav-logo" href="#hero" aria-label="Abhinav Mehra home">AM<span>.</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false">☰</button>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
     </ul>
-    <div style="display:flex;align-items:center;gap:0.5rem;">
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">🌙</button>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
-    </div>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
   </nav>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-content" data-aos="fade-down" data-aos-duration="900">
-      <p class="hero-greeting">Hi, I'm</p>
-      <h1>ABHINAV MEHRA</h1>
-      <p class="hero-tagline"><span id="typed-text"></span><span class="cursor">|</span><br>
-        <span class="accent-green">Django · Flask · FastAPI · REST APIs · SQL</span>
-      </p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn btn-primary">Explore My Work</a>
-        <a href="resume.pdf" download class="btn btn-outline">Download Resume</a>
-      </div>
-      <div class="social-icons">
-        <a href="mailto:abhinavmehra@email.com" aria-label="Email" title="Email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-        </a>
-        <a href="tel:+917807758664" aria-label="Phone" title="Call +91 78077 58664">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.08 6.08l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        </a>
-        <a href="https://github.com/abhinavmehra031-source" target="_blank" aria-label="GitHub" title="GitHub">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/abhinav-mehra-203046362/" target="_blank" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="hero-blob"></div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container" data-aos="fade-right" data-aos-duration="800">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I'm a <span class="accent-blue">B.Tech Computer Science Engineering</span> student (2022–2026) specializing in backend systems and APIs.</p>
-          <p>Skilled in designing and shipping <span class="accent-green">production-style applications</span> with Python — from REST APIs to ML pipelines. Fast learner with a track record of independent problem-solving and hackathon wins.</p>
-          <p>I enjoy turning complex problems into clean, efficient backend solutions.</p>
+  <main>
+    <section id="hero" class="hero section-shell">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-inner reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+        <p class="hero-kicker">Hi, I'm Abhinav Mehra</p>
+        <h1>Building at the intersection of <span class="gradient-text">AI & software.</span></h1>
+        <p class="hero-role">AI/ML <i>·</i> Computer Vision <i>·</i> Python Full Stack</p>
+        <p class="hero-copy">I build intelligent applications, Python backends and practical tools that turn ideas into working software.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore projects <span>↘</span></a>
+          <a href="#contact" class="btn btn-ghost">Get in touch <span>↗</span></a>
         </div>
-        <div class="about-stats">
-          <div class="stat-card"><span class="stat-num accent-blue">3+</span><span>Years Coding</span></div>
-          <div class="stat-card"><span class="stat-num accent-green">5+</span><span>Projects Built</span></div>
-          <div class="stat-card"><span class="stat-num accent-green">1</span><span>Internship</span></div>
+        <div class="hero-socials">
+          <a href="https://github.com/abhinavmehra031-source" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/abhinav-mehra-203046362/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         </div>
       </div>
-    </div>
-  </section>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-core">AM<span>_</span></div><span class="orbit-label label-python">PYTHON</span><span class="orbit-label label-ai">AI / ML</span><span class="orbit-label label-api">APIs</span></div>
+      <a href="#about" class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-left">Experience</h2>
-      <div class="timeline" data-aos="fade-left" data-aos-delay="100">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>AI/ML Intern</h3>
-              <span class="timeline-company">CS Infotech, Chandigarh</span>
-              <span class="timeline-date">Jan 2025 – Jun 2026</span>
-            </div>
-            <ul>
-              <li>Developed and trained machine learning models in Python using <span class="accent-blue">Pandas, NumPy, and Scikit-learn</span>.</li>
-              <li>Built end-to-end data preprocessing and prediction pipelines.</li>
-              <li>Performed data analysis, feature engineering, and model evaluation.</li>
-            </ul>
-          </div>
+    <section id="about" class="section-shell section">
+      <div class="section-heading reveal"><span class="section-index">01 / ABOUT</span><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p class="lead">I'm a Computer Science graduate interested in building useful software with Python, backend engineering and applied AI.</p>
+          <p>I enjoy learning by building—from web applications and REST APIs to machine-learning and computer-vision projects. I'm currently strengthening my engineering fundamentals while developing <strong>TachyonPulse</strong>, a Python profiling and observability project.</p>
+          <p>I'm looking for opportunities where I can contribute, learn from experienced engineers and grow as a developer.</p>
+          <a class="text-link" href="https://github.com/abhinavmehra031-source" target="_blank" rel="noreferrer">Explore my GitHub <span>↗</span></a>
+        </div>
+        <div class="about-aside reveal">
+          <div class="info-card"><span class="info-label">FOCUS</span><strong>Python · AI/ML · Computer Vision</strong></div>
+          <div class="info-card"><span class="info-label">EDUCATION</span><strong>B.Tech, Computer Science & Engineering</strong></div>
+          <div class="info-card"><span class="info-label">BASED IN</span><strong>Himachal Pradesh, India</strong></div>
+          <div class="info-card"><span class="info-label">CURRENTLY BUILDING</span><strong>TachyonPulse <span class="live-pill">IN PROGRESS</span></strong></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Projects</h2>
+    <section id="experience" class="section-shell section section-muted">
+      <div class="section-heading reveal"><span class="section-index">02 / EXPERIENCE</span><h2>Where I've <span class="gradient-text">grown.</span></h2></div>
+      <article class="experience-card reveal">
+        <div class="experience-date">JAN — JUN 2026</div>
+        <div><span class="experience-type">INTERNSHIP</span><h3>AI/ML Intern</h3><p class="company">CS Infotech</p><p>Hands-on internship experience across Python, AI/ML workflows and data science, supported by practical project-based work.</p><div class="tag-row"><span>Python</span><span>AI / ML</span><span>Data Science</span><span>Django</span></div></div>
+      </article>
+    </section>
+
+    <section id="projects" class="section-shell section">
+      <div class="section-heading reveal"><span class="section-index">03 / SELECTED WORK</span><h2>Projects that show <span class="gradient-text">how I build.</span></h2><p class="section-intro">A selection of experiments and applications. Explore the source code and live builds where available.</p></div>
       <div class="projects-grid">
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="0">
-          <div class="project-top">
-            <h3>Assessment Task</h3>
-            <p>A full-stack assessment project built and deployed on Vercel showcasing backend and frontend integration.</p>
-          </div>
-          <div class="project-tags">
-            <span>Python</span><span>FastAPI</span><span>JavaScript</span><span>Vercel</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/abhinavmehra031-source/assignment" target="_blank" class="btn btn-sm btn-outline">View Repo</a>
-            <a href="https://assignment-delta-rust-39.vercel.app/" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="project-top">
-            <h3>Object Detection using YOLO</h3>
-            <p>Full-stack web app with live MJPEG webcam streaming and real-time object detection powered by YOLOv8.</p>
-          </div>
-          <div class="project-tags">
-            <span>Django</span><span>Python</span><span>OpenCV</span><span>YOLOv8</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/abhinavmehra031-source/Object-Detection-" target="_blank" class="btn btn-sm btn-outline">View Repo</a>
-            <a href="https://object-detection-using-yolo-9xhw.onrender.com" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="project-top">
-            <h3>Daylight — Productivity Assistant</h3>
-            <p>Client-side productivity tool for task planning, schedule importing, and daily workflow management. Zero dependencies.</p>
-          </div>
-          <div class="project-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-          <div class="project-links">
-            <a href="https://tourmaline-malabi-a79c11.netlify.app/" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-          <div class="project-top">
-            <h3>AI Resume Analyzer</h3>
-            <p>AI-powered resume analysis tool that parses resumes and provides structured feedback and insights using LLM integration.</p>
-          </div>
-          <div class="project-tags">
-            <span>Python</span><span>FastAPI</span><span>AI</span><span>REST API</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/abhinavmehra031-source/Ai-Resume-Analyzer" target="_blank" class="btn btn-sm btn-outline">View Repo</a>
-            <a href="https://ai-resume-1-lb0y.onrender.com" target="_blank" class="btn btn-sm btn-primary">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-          <div class="project-top">
-            <h3>Eye Disease Detection</h3>
-            <p>ML pipeline for automated detection of eye diseases from retinal images using classification models and data augmentation.</p>
-          </div>
-          <div class="project-tags">
-            <span>ML</span><span>Python</span><span>Scikit-learn</span><span>Data Pipelines</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/abhinavmehra031-source/Eye-disease-detection" target="_blank" class="btn btn-sm btn-outline">View Repo</a>
-          </div>
-        </div>
-
-
-
+        <article class="project-card project-featured reveal">
+          <div class="project-visual visual-profiler"><span class="visual-chip">01 / IN DEVELOPMENT</span><div class="terminal-window"><div class="terminal-bar"><b></b><b></b><b></b><span>tachyonpulse — profiler</span></div><div class="terminal-lines"><p><i>$</i> tachyon attach --pid 4821</p><p class="terminal-dim">sampling process stacks...</p><div class="metric-row"><span>CPU SAMPLES</span><strong>LIVE</strong></div><div class="fake-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><p class="terminal-green">✓ snapshot captured</p></div></div></div>
+          <div class="project-body"><div class="project-meta"><span>PYTHON · OBSERVABILITY</span><span class="live-pill">CURRENTLY BUILDING</span></div><h3>TachyonPulse</h3><p>A Python process-profiling and observability project focused on inspecting running processes, sampling stack traces and visualising performance data.</p><div class="tag-row"><span>Python</span><span>FastAPI</span><span>React</span><span>Profiling</span></div><a class="project-link" href="https://github.com/abhinavmehra031-source/TachyonPulse" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a></div>
+        </article>
+        <article class="project-card reveal"><div class="project-visual visual-resume"><span class="visual-chip">02 / WEB APP</span><div class="doc-illustration"><div class="doc-avatar"></div><b></b><b></b><b></b><div class="doc-highlight">RESUME<br/>INSIGHTS</div></div></div><div class="project-body"><div class="project-meta">DJANGO · DOCUMENT PARSING</div><h3>AI Resume Analyzer</h3><p>A Django application that parses PDF and DOCX resumes and presents structured resume information and job-application insights.</p><div class="tag-row"><span>Python</span><span>Django</span><span>PyPDF2</span><span>DOCX</span></div><div class="project-links"><a class="project-link" href="https://github.com/abhinavmehra031-source/Ai-Resume-Analyzer" target="_blank" rel="noreferrer">Source code ↗</a><a class="project-link" href="https://ai-resume-1-lb0y.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-yolo"><span class="visual-chip">03 / COMPUTER VISION</span><div class="scan-frame"><div class="scan-box"><span>OBJECT DETECTED</span></div><div class="scan-cross"></div></div></div><div class="project-body"><div class="project-meta">COMPUTER VISION</div><h3>YOLO Object Detection</h3><p>A computer-vision web application for image, video and webcam detection using YOLOv8 and OpenCV.</p><div class="tag-row"><span>Python</span><span>Django</span><span>OpenCV</span><span>YOLOv8</span></div><div class="project-links"><a class="project-link" href="https://github.com/abhinavmehra031-source/Object-Detection-" target="_blank" rel="noreferrer">Source code ↗</a><a class="project-link" href="https://object-detection-using-yolo-9xhw.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-eye"><span class="visual-chip">04 / DEEP LEARNING</span><div class="eye-art"><div class="eye-shape"><div class="eye-iris"></div></div><span>IMAGE CLASSIFICATION</span></div></div><div class="project-body"><div class="project-meta">PYTORCH · DEEP LEARNING</div><h3>Eye Disease Detection</h3><p>An educational retinal-image classification project using EfficientNet-B0 and PyTorch. Not intended for medical diagnosis.</p><div class="tag-row"><span>Python</span><span>PyTorch</span><span>EfficientNet-B0</span></div><a class="project-link" href="https://github.com/abhinavmehra031-source/Eye-disease-detection" target="_blank" rel="noreferrer">Explore repository ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-daylight"><span class="visual-chip">05 / PRODUCTIVITY</span><div class="calendar-art"><div class="calendar-top">TODAY <span>✦</span></div><div class="calendar-task done">✓ Plan the day</div><div class="calendar-task">◯ Focus session</div><div class="calendar-task">◯ Review tasks</div></div></div><div class="project-body"><div class="project-meta">FRONTEND · PRODUCTIVITY</div><h3>Daylight</h3><p>A client-side productivity tool for task planning, schedule importing and daily workflow management.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://tourmaline-malabi-a79c11.netlify.app/" target="_blank" rel="noreferrer">Live demo ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-assignment"><span class="visual-chip">06 / FULL STACK</span><div class="code-art"><span>const</span> project = {<br/><i>&nbsp; frontend: "ready",</i><br/><i>&nbsp; backend: "connected"</i><br/>};<br/><strong>✓ deployed</strong></div></div><div class="project-body"><div class="project-meta">FULL STACK · ASSESSMENT</div><h3>Assessment Task</h3><p>A full-stack assessment project demonstrating frontend and backend integration.</p><div class="tag-row"><span>Python</span><span>FastAPI</span><span>JavaScript</span></div><div class="project-links"><a class="project-link" href="https://github.com/abhinavmehra031-source/assignment" target="_blank" rel="noreferrer">Source code ↗</a><a class="project-link" href="https://assignment-delta-rust-39.vercel.app/" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <h2 class="section-title" data-aos="zoom-in">Skills</h2>
+    <section id="skills" class="section-shell section section-muted">
+      <div class="section-heading reveal"><span class="section-index">04 / TOOLBOX</span><h2>Tools I work <span class="gradient-text">with.</span></h2></div>
       <div class="skills-grid">
-
-        <div class="skill-category" data-aos="zoom-in" data-aos-delay="0">
-          <h4><span class="cat-icon">⚙️</span> Backend Development</h4>
-          <div class="skill-tags">
-            <span>Python</span><span>Django</span><span>Flask</span><span>FastAPI</span><span>REST API Design</span>
-          </div>
-        </div>
-
-        <div class="skill-category" data-aos="zoom-in" data-aos-delay="100">
-          <h4><span class="cat-icon">🗄️</span> Databases</h4>
-          <div class="skill-tags">
-            <span>MySQL</span><span>MongoDB</span>
-          </div>
-        </div>
-
-        <div class="skill-category" data-aos="zoom-in" data-aos-delay="200">
-          <h4><span class="cat-icon">🤖</span> ML / Data Analysis</h4>
-          <div class="skill-tags">
-            <span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>EDA</span>
-          </div>
-        </div>
-
-        <div class="skill-category" data-aos="zoom-in" data-aos-delay="300">
-          <h4><span class="cat-icon">🌐</span> Web / Testing</h4>
-          <div class="skill-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Postman</span><span>Thunder Client</span>
-          </div>
-        </div>
-
-        <div class="skill-category" data-aos="zoom-in" data-aos-delay="400">
-          <h4><span class="cat-icon">🛠️</span> Additional Tools</h4>
-          <div class="skill-tags">
-            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Kali Linux</span><span>Ethical Hacking</span>
-          </div>
-        </div>
-
+        <div class="skill-card reveal"><span class="skill-number">01</span><h3>Backend & APIs</h3><div class="tag-row"><span>Python</span><span>Django</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span></div></div>
+        <div class="skill-card reveal"><span class="skill-number">02</span><h3>AI / Machine Learning</h3><div class="tag-row"><span>Scikit-learn</span><span>PyTorch</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div></div>
+        <div class="skill-card reveal"><span class="skill-number">03</span><h3>Computer Vision</h3><div class="tag-row"><span>OpenCV</span><span>YOLOv8</span><span>EfficientNet</span><span>MediaPipe</span></div></div>
+        <div class="skill-card reveal"><span class="skill-number">04</span><h3>Web & Databases</h3><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span><span>MongoDB</span></div></div>
+        <div class="skill-card reveal"><span class="skill-number">05</span><h3>Tools & Workflow</h3><div class="tag-row"><span>Git</span><span>GitHub</span><span>Docker</span><span>Linux</span><span>VS Code</span></div></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container" data-aos="fade-up">
-      <h2 class="section-title">Get In Touch</h2>
-      <p class="contact-sub">Have a project in mind or want to collaborate? Drop me a message.</p>
-      <form id="contact-form" class="contact-form">
-        <div class="form-row">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
-        </div>
-        <input type="text" name="subject" placeholder="Subject" required />
-        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-        <p id="form-status" class="form-status"></p>
-      </form>
-    </div>
-  </section>
+    <section class="github-strip section-shell">
+      <div class="github-inner reveal"><div><span class="section-index">05 / OPEN SOURCE & LEARNING</span><h2>See what I'm <span class="gradient-text">working on.</span></h2><p>Browse my repositories, experiments and ongoing development.</p></div><a class="btn btn-primary" href="https://github.com/abhinavmehra031-source" target="_blank" rel="noreferrer">Visit GitHub <span>↗</span></a></div>
+    </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <p>Designed & Built by <span class="accent-blue">Abhinav Mehra</span> · <span class="accent-green">2025</span></p>
-  </footer>
-
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <section id="contact" class="section-shell section section-contact">
+      <div class="section-heading reveal"><span class="section-index">06 / CONTACT</span><h2>Have something in <span class="gradient-text">mind?</span></h2><p class="section-intro">I'm open to entry-level opportunities, collaborations and conversations about software and AI.</p></div>
+      <div class="contact-layout">
+        <div class="contact-note reveal"><p class="lead">Let's build something meaningful.</p><a href="https://www.linkedin.com/in/abhinav-mehra-203046362/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><a href="https://github.com/abhinavmehra031-source" target="_blank" rel="noreferrer">Follow on GitHub ↗</a></div>
+        <form id="contact-form" class="contact-form reveal">
+          <div class="form-row"><label>Your name<input type="text" name="name" placeholder="Name" required /></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required /></label></div>
+          <label>Subject<input type="text" name="subject" placeholder="What would you like to discuss?" required /></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Write your message..." required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send message <span>↗</span></button><p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="nav-logo" href="#hero">AM<span>.</span></a><p>Designed & built by Abhinav Mehra · 2026</p><a href="#hero">Back to top ↑</a></footer>
+  <button id="back-to-top" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
