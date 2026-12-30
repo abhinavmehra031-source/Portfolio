@@ -1,111 +1,58 @@
-// AOS Init
-AOS.init({ once: true, offset: 80, easing: 'ease-out-cubic' });
+const progressBar=document.getElementById('scroll-progress');
+const navbar=document.getElementById('navbar');
+const backToTop=document.getElementById('back-to-top');
+const navLinks=document.querySelector('.nav-links');
+const hamburger=document.getElementById('hamburger');
 
-// Scroll progress bar
-const progressBar = document.getElementById('scroll-progress');
-window.addEventListener('scroll', () => {
-  const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
-  progressBar.style.width = scrolled + '%';
-});
-
-// Navbar scroll effect + active nav highlight
-const navbar = document.getElementById('navbar');
-const sections = document.querySelectorAll('section[id]');
-const navAnchors = document.querySelectorAll('.nav-links a');
-
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 50);
-
-  let current = '';
-  sections.forEach(sec => {
-    if (window.scrollY >= sec.offsetTop - 120) current = sec.getAttribute('id');
-  });
-  navAnchors.forEach(a => {
-    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
-  });
-});
-
-// Typing animation
-const phrases = ['Python Developer', 'Backend Engineer', 'API Specialist', 'ML Enthusiast'];
-let pi = 0, ci = 0, deleting = false;
-const typedEl = document.getElementById('typed-text');
-
-function type() {
-  const word = phrases[pi];
-  typedEl.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
-  if (!deleting && ci > word.length) { deleting = true; setTimeout(type, 1500); return; }
-  if (deleting && ci < 0) { deleting = false; pi = (pi + 1) % phrases.length; }
-  setTimeout(type, deleting ? 60 : 100);
+function onScroll(){
+  const maxScroll=document.documentElement.scrollHeight-window.innerHeight;
+  progressBar.style.width=(maxScroll>0?(window.scrollY/maxScroll)*100:0)+'%';
+  navbar.classList.toggle('scrolled',window.scrollY>24);
+  backToTop.classList.toggle('visible',window.scrollY>500);
 }
-type();
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-// Hamburger menu
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.querySelector('.nav-links');
-hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(link =>
-  link.addEventListener('click', () => navLinks.classList.remove('open'))
-);
-
-// Theme toggle
-const themeBtn = document.getElementById('theme-toggle');
-const saved = localStorage.getItem('theme');
-if (saved === 'light') { document.body.classList.add('light'); themeBtn.textContent = '☀️'; }
-
-themeBtn.addEventListener('click', () => {
-  const isLight = document.body.classList.toggle('light');
-  themeBtn.textContent = isLight ? '☀️' : '🌙';
-  localStorage.setItem('theme', isLight ? 'light' : 'dark');
+hamburger.addEventListener('click',()=>{
+  const isOpen=navLinks.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded',String(isOpen));
+  hamburger.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation');
+  hamburger.textContent=isOpen?'×':'☰';
 });
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+  navLinks.classList.remove('open');hamburger.setAttribute('aria-expanded','false');hamburger.textContent='☰';
+}));
 
-// Contact form
-document.getElementById('contact-form').addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const form = e.target;
-  const status = document.getElementById('form-status');
-  const btn = form.querySelector('button[type="submit"]');
-
-  const payload = {
-    name: form.name.value.trim(),
-    email: form.email.value.trim(),
-    subject: form.subject.value.trim(),
-    message: form.message.value.trim(),
-  };
-
-  btn.disabled = true;
-  btn.textContent = 'Sending...';
-  status.className = 'form-status';
-  status.textContent = '';
-
-  try {
-    const res = await fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
+const sections=[...document.querySelectorAll('main section[id]')];
+const anchors=[...document.querySelectorAll('.nav-links a')];
+if('IntersectionObserver'in window){
+  const sectionObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting)anchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));
     });
+  },{rootMargin:'-35% 0px -55% 0px'});
+  sections.forEach(section=>sectionObserver.observe(section));
+  const revealObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));}
 
-    const contentType = res.headers.get('content-type') || '';
-    if (!contentType.includes('application/json')) {
-      // API not available (local static serving) — simulate success
-      status.textContent = '✅ Message received! I\'ll get back to you soon.';
-      status.className = 'form-status success';
-      form.reset();
-      return;
-    }
+backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 
-    const data = await res.json();
-    if (res.ok) {
-      status.textContent = '✅ Message sent! I\'ll get back to you soon.';
-      status.className = 'form-status success';
-      form.reset();
-    } else {
-      throw new Error(data.detail || 'Something went wrong.');
-    }
-  } catch (err) {
-    status.textContent = `❌ ${err.message}`;
-    status.className = 'form-status error';
-  } finally {
-    btn.disabled = false;
-    btn.textContent = 'Send Message';
-  }
+const form=document.getElementById('contact-form');
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  const status=document.getElementById('form-status');
+  const button=form.querySelector('button[type="submit"]');
+  const payload=Object.fromEntries(new FormData(form).entries());
+  button.disabled=true;button.textContent='Sending…';status.className='form-status';status.textContent='';
+  try{
+    const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const contentType=response.headers.get('content-type')||'';
+    if(!response.ok)throw new Error(contentType.includes('application/json')?(await response.json()).detail||'Unable to send your message.':'Contact service is unavailable right now.');
+    if(!contentType.includes('application/json'))throw new Error('Contact service is unavailable right now. Please use LinkedIn to reach me.');
+    form.reset();status.textContent='Message sent successfully. Thank you!';status.classList.add('success');
+  }catch(error){
+    status.textContent=error.message||'Something went wrong. Please try LinkedIn instead.';status.classList.add('error');
+  }finally{button.disabled=false;button.innerHTML='Send message <span>↗</span>';}
 });
